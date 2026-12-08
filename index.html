@@ -1,0 +1,293 @@
+﻿<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Registre paroissial de décès de Rognac, folio 9r (1720) : double édition</title>
+<style>
+  :root { font-family: Georgia, "Times New Roman", serif; color: #1f2937; background: #f8f6f2; }
+  body { max-width: 76rem; margin: 0 auto; padding: 2rem 1rem; line-height: 1.6; }
+  header.site { text-align: center; border-bottom: 2px solid #92400e; padding-bottom: 1rem; margin-bottom: 1.5rem; }
+  h1 { font-size: 1.5rem; color: #92400e; margin: 0 0 .3rem; }
+  h2 { font-size: 1.15rem; color: #92400e; border-bottom: 1px solid #d6c7b0; padding-bottom: .2rem; }
+  .toggle { text-align: center; margin: 1rem 0 1.5rem; }
+  .toggle button { font-family: inherit; font-size: 1rem; padding: .45rem 1.2rem; margin: 0 .3rem;
+    border: 1px solid #92400e; background: #fff; color: #92400e; cursor: pointer; border-radius: 4px; }
+  .toggle button.on { background: #92400e; color: #fff; }
+  .presentation { background: #fff; border: 1px solid #e5ddd0; border-radius: 6px; padding: 1rem 1.4rem; margin-bottom: 2rem; }
+  .presentation p { margin: .4rem 0; }
+  .parallel { display: flex; gap: 1.5rem; align-items: flex-start; }
+  .facsimile { flex: 0 0 26rem; position: sticky; top: 1rem; }
+  .facsimile .frame { position: relative; border: 1px solid #d6c7b0; background: #fff;
+    border-radius: 4px; overflow: hidden; max-height: 44rem; overflow-y: auto; }
+  .facsimile img { width: 100%; display: block; }
+  .facsimile .overlay { position: absolute; left: 2%; width: 96%; border: 2px solid #b45309;
+    background: rgba(180, 83, 9, .18); border-radius: 3px; display: none; pointer-events: none; }
+  .facsimile .caption { font-size: .85rem; color: #6b7280; margin-top: .4rem; }
+  .facsimile .img-error { padding: 2rem 1rem; text-align: center; color: #6b7280; font-style: italic; }
+  .facsimile img { width: 100%; }
+  #texte { flex: 1; min-width: 0; }
+  body.courant .diplo { display: none; }
+  body.courant .lb { display: none; }
+  .diplo, .courant { display: inline; }
+  .act { position: relative; border-left: 3px solid #d6c7b0; padding-left: 9.5rem; margin: 0 0 1.6rem; }
+  .act h3 { margin: 0 0 .3rem; font-size: 1rem; color: #6b7280; font-weight: normal; }
+  .act h3 .voir { font-size: .85rem; border: 1px solid #92400e; color: #92400e; background: #fff;
+    border-radius: 3px; cursor: pointer; margin-left: .5rem; font-family: inherit; }
+  .marge { position: absolute; left: 0; top: 0; width: 8rem; font-style: italic; color: #6b7280;
+    font-size: .9rem; border-right: 1px solid #e5ddd0; padding-right: .6rem; }
+  .fw { text-align: right; color: #6b7280; font-size: .9rem; }
+  .head-folio { text-align: center; font-style: italic; margin-bottom: 1.5rem; }
+  .timbre { color: #6b7280; font-size: .9em; }
+  .pers, .place { color: #1d4ed8; text-decoration: none; border-bottom: 1px dotted #1d4ed8; }
+  .pers:hover, .place:hover { background: #dbeafe; }
+  ul.index { list-style: none; padding-left: 0; }
+  ul.index li { padding: .15rem 0; }
+  .note-ed { font-size: .9rem; color: #6b7280; }
+  footer { margin-top: 3rem; border-top: 1px solid #d6c7b0; padding-top: 1rem; font-size: .85rem; color: #6b7280; }
+  @media (max-width: 60rem) {
+    .parallel { flex-direction: column; }
+    .facsimile { position: static; width: 100%; flex: none; }
+    .act { padding-left: 0; }
+    .marge { position: static; width: auto; border-right: none; margin-bottom: .3rem; }
+  }
+</style>
+</head>
+<body class="diplo">
+
+<header class="site">
+  <h1>Registre paroissial de décès de Rognac, folio 9r : double édition semi-diplomatique et courante</h1>
+  <p class="note-ed">Décès du 17 septembre au 2 octobre 1720 — Transcription : Gaëlle Le Dantec</p>
+  <div class="toggle">
+    <button type="button" id="btn-diplo" class="on" onclick="setEdition('diplo')">Édition semi-diplomatique</button>
+    <button type="button" id="btn-courant" onclick="setEdition('courant')">Édition courante</button>
+  </div>
+</header>
+
+<section class="presentation" id="presentation">
+  <h2>Manuscrit et projet</h2>
+  <p><strong>Source :</strong> registre paroissial de décès de la commune de
+  Rognac, années 1719-1720, 12 folios. Aix-en-Provence, Archives départementales
+  des Bouches-du-Rhône, cote <strong>202 E 247-6</strong>. Le folio encodé ici,
+  le folio <strong>9r</strong>, couvre les décès survenus du 17 septembre au
+  2 octobre 1720.</p>
+  <p><strong>Rognac</strong> est une commune située à une vingtaine de kilomètres
+  au nord de Marseille, sur la rive orientale de l'étang de Berre.</p>
+  <p><strong>Projet :</strong> l'édition électronique des registres de décès de
+  1720 des communes du pourtour de l'étang de Berre s'inscrit dans un projet
+  d'étude de l'INED (Institut national d'études démographiques) sur l'extension
+  de la peste de Marseille à cet espace géographique : quand les premiers décès
+  clairement identifiés comme liés à la peste sont-ils survenus, dans quelle
+  commune en premier, et comment et avec quelle rapidité l'épidémie s'est-elle
+  répandue de commune à commune autour de l'étang de Berre ?</p>
+  <p><strong>Cadre :</strong> cours du Master Humanités Classiques et Patrimoine
+  (HCP), Université Côte d'Azur. Droits de diffusion et de reproduction :
+  Gaëlle Le Dantec, CEPAM, UMR 7264, 24 avenue des Diables Bleus, 06300 Nice.</p>
+</section>
+
+<div class="parallel">
+
+  <aside class="facsimile" id="facsimile">
+    <div class="frame" id="frame">
+      <img id="facsimile-img" src="img/fol_9r.jpg" alt="Folio 9r du registre de décès de Rognac (AD Bouches-du-Rhône, 202 E 247-6)"
+        onerror="this.style.display='none';document.getElementById('img-error').style.display='block'"/>
+      <div id="img-error" class="img-error" style="display:none">
+        Image du folio non chargée.<br/>Placez le fichier <code>fol_9r.jpg</code>
+        dans un dossier <code>img/</code> à côté de cette page.
+      </div>
+      <div class="overlay" id="overlay"></div>
+    </div>
+    <p class="caption">Folio 9r — Archives départementales des Bouches-du-Rhône, 202 E 247-6.
+    Cliquez sur « Voir » en face d'un acte pour le localiser sur l'image.</p>
+  </aside>
+
+  <section id="texte">
+    <div class="head-folio"><span class="timbre">Folio 9 — [Timbre : GENERALITÉ D'AIX]</span>
+      <span class="diplo">Tempus pestilentie</span><span class="courant">[Tempus pestilentiae]</span></div>
+
+    <section class="act" id="act-1" data-zone="13.6,21">
+      <aside class="marge">Mort<br/>Jean<br/>Goyran<br/>dit Seignor</aside>
+      <h3>Acte n° 1 — 17 septembre 1720
+        <button type="button" class="voir" onclick="showZone('act-1')">Voir</button></h3>
+      <p>L'an mil sept <span class="timbre">[timbre fiscal]</span> cent vingt et le
+      <br class="lb"/>dix sept septembre <span class="timbre">[timbre fiscal]</span> est
+      <span class="diplo">decedé</span><span class="courant">décédé</span>
+      <a class="pers" href="#idx-p-jean-goyran-seignor">Jean Goyran dit Seignor</a>
+      <br class="lb"/>âgé d'environ trente ans
+      <br class="lb"/>et a <span class="diplo">eté</span><span class="courant">a été</span> enseveli dans le <a class="place" href="#idx-pl-cimetiere-paroisse">cimetiere
+      <br class="lb"/>de cette paroisse</a>.
+      Aubert, curé <span class="timbre">[paraphe]</span>.</p>
+    </section>
+
+    <section class="act" id="act-2" data-zone="21,30.3">
+      <aside class="marge">Mort<br/>Joseph<br/>Perin</aside>
+      <h3>Acte n° 2 — 19 septembre 1720
+        <button type="button" class="voir" onclick="showZone('act-2')">Voir</button></h3>
+      <p>L'an que dessus et le dix neuf septembre est
+      <span class="diplo">dece</span><span class="courant">décé</span><br class="lb"/><span class="diplo">dé</span><span class="courant">dé</span>
+      <a class="pers" href="#idx-p-joseph-perin">Joseph Perin</a> âgé de six mois et a
+      <span class="diplo">eté</span><span class="courant">a été</span> enseveli
+      <br class="lb"/>dans <a class="place" href="#idx-pl-vigne-puis">sa vigne près du puis</a>.
+      Aubert, curé <span class="timbre">[paraphe]</span>.</p>
+    </section>
+
+    <section class="act" id="act-3" data-zone="30.3,37.7">
+      <aside class="marge">Morte<br/>Marie<br/>Perin</aside>
+      <h3>Acte n° 3 — 22 septembre 1720
+        <button type="button" class="voir" onclick="showZone('act-3')">Voir</button></h3>
+      <p>L'an que dessus et le vingt deux septembre morte
+      <br class="lb"/><a class="pers" href="#idx-p-marie-perin">Marie Perin</a> âgée de trois ans sept mois et cinq
+      <br class="lb"/>jours et a <span class="diplo">eté</span><span class="courant">a été</span> ensevelie dans <a class="place" href="#idx-pl-vigne-puis">la même vigne</a>.
+      <br class="lb"/>Aubert, curé <span class="timbre">[paraphe]</span>.</p>
+    </section>
+
+    <section class="act" id="act-4" data-zone="37.7,49.2">
+      <aside class="marge">Morte<br/>Marie<br/>Rose<br/>Reynaud</aside>
+      <h3>Acte n° 4 — 24 septembre 1720
+        <button type="button" class="voir" onclick="showZone('act-4')">Voir</button></h3>
+      <p>L'an que dessus et le vingt quatre septembre est
+      <br class="lb"/><span class="diplo">decedée</span><span class="courant">décédée</span> et a <span class="diplo">eté</span><span class="courant">a été</span> ensevelie dans le <a class="place" href="#idx-pl-cimetiere-paroisse">cimetiere
+      <br class="lb"/>de cette paroisse</a>
+      <a class="pers" href="#idx-p-marie-rose-reynaud">Marie Rose Reynaud</a> fille de
+      <br class="lb"/><a class="pers" href="#idx-p-joseph-reynaud">S(ieu)r Joseph Reynaud
+      <span class="diplo">m(aîtr)e</span><span class="courant">maître</span> chirurgien</a> âgée de seize
+      <br class="lb"/>mois. Aubert, curé <span class="timbre">[paraphe]</span>.</p>
+    </section>
+
+    <section class="act" id="act-5" data-zone="49.2,58.6">
+      <aside class="marge">Mort<br/>Joseph<br/>Goyran<br/>dit Job</aside>
+      <h3>Acte n° 5 — 26 septembre 1720
+        <button type="button" class="voir" onclick="showZone('act-5')">Voir</button></h3>
+      <p>L'an que dessus et le vingt six septembre est <span class="diplo">decedé</span><span class="courant">décédé</span>
+      <br class="lb"/>du mal contagieux
+      <a class="pers" href="#idx-p-joseph-goyran-job">Joseph Goyran Caballon dit Job</a> âgé d'environ trente ans et a <span class="diplo">eté</span><span class="courant">a été</span> enseveli dans
+      <br class="lb"/><a class="place" href="#idx-pl-vigne-puis">sa vigne près du puis</a>.
+      Aubert, curé <span class="timbre">[paraphe]</span>.</p>
+    </section>
+
+    <section class="act" id="act-6" data-zone="58.6,69.1">
+      <aside class="marge">Mort<br/>Jacques<br/>Perin</aside>
+      <h3>Acte n° 6 — 28 septembre 1720
+        <button type="button" class="voir" onclick="showZone('act-6')">Voir</button></h3>
+      <p>L'an que dessus et le vingt huit septembre est <span class="diplo">dece</span><span class="courant">déce</span><br class="lb"/><span class="diplo">dé</span><span class="courant">dé</span> du mal contagieux
+      <a class="pers" href="#idx-p-jacques-perin">Jacques Perin</a> après avoir
+      <br class="lb"/>reçu les <span class="diplo">sacremens</span><span class="courant">sacrements</span> de <span class="diplo">l'Eglise</span><span class="courant">l'Église</span> âgé d'environ
+      <br class="lb"/>quarante cinq ans, et a <span class="diplo">eté</span><span class="courant">a été</span> enseveli dans sa
+      <br class="lb"/><a class="place" href="#idx-pl-vigne-puis">vigne près du puis</a>.
+      Aubert, curé <span class="timbre">[paraphe]</span>.</p>
+    </section>
+
+    <section class="act" id="act-7" data-zone="69.1,79.6">
+      <aside class="marge">Morte<br/>Catherine<br/>Barbe</aside>
+      <h3>Acte n° 7 — 30 septembre 1720
+        <button type="button" class="voir" onclick="showZone('act-7')">Voir</button></h3>
+      <p>L'an que dessus et le trente septembre morte Ca<br class="lb"/><span class="diplo">therine</span><span class="courant">therine</span>
+      <a class="pers" href="#idx-p-catherine-barbe">Catherine Barbe dite Cucuronde</a> épouse de
+      <a class="pers" href="#idx-p-joseph-leirand-camus">Joseph Leirand Camus</a> âgée de
+      <br class="lb"/><span class="diplo">cinq(uan)te</span><span class="courant">cinquante</span> cinq ans après avoir
+      <br class="lb"/>reçu les <span class="diplo">sacremens</span><span class="courant">sacrements</span> de <span class="diplo">l'Eglise</span><span class="courant">l'Église</span> et a <span class="diplo">eté</span><span class="courant">a été</span> ensevelie dans
+      <br class="lb"/><a class="place" href="#idx-pl-vigne-glaciere">la vigne au dessus de la glaciere</a>.
+      <br class="lb"/>Aubert, curé <span class="timbre">[paraphe]</span>.</p>
+    </section>
+
+    <section class="act" id="act-8" data-zone="79.6,86.9">
+      <aside class="marge">Mort<br/>Antoine<br/>Veran</aside>
+      <h3>Acte n° 8 — 30 septembre 1720
+        <button type="button" class="voir" onclick="showZone('act-8')">Voir</button></h3>
+      <p>L'an et jour que dessus est <span class="diplo">decedé</span><span class="courant">décédé</span> du mal conta<br class="lb"/><span class="diplo">gieux</span><span class="courant">gieux</span>
+      <a class="pers" href="#idx-p-antoine-veran">Antoine Veran</a> âgé de
+      <span class="diplo">cinq(uan)te</span><span class="courant">cinquante</span> ans après avoir
+      <br class="lb"/>reçu les <span class="diplo">sacremens</span><span class="courant">sacrements</span> de <span class="diplo">l'Eglise</span><span class="courant">l'Église</span> et a <span class="diplo">eté</span><span class="courant">a été</span> enseveli
+      <br class="lb"/>dans <a class="place" href="#idx-pl-ferrage-fauconniere">le ferrage allans a Fauconniere</a>.
+      <br class="lb"/>Aubert, curé <span class="timbre">[paraphe]</span>.</p>
+    </section>
+
+    <section class="act" id="act-9" data-zone="86.9,96.3">
+      <aside class="marge">Mort<br/>Esprit<br/>André<br/>Goyran</aside>
+      <h3>Acte n° 9 — 2 octobre 1720
+        <button type="button" class="voir" onclick="showZone('act-9')">Voir</button></h3>
+      <p>L'an que dessus et le deux octobre est <span class="diplo">decedé</span><span class="courant">décédé</span> du
+      <br class="lb"/>mal contagieux
+      <a class="pers" href="#idx-p-esprit-andre-goyran">Esprit André Goyran</a> fils de
+      <a class="pers" href="#idx-p-joseph-quiden">Joseph dit Quiden</a> âgé de cinq ans quatre mois et a <span class="diplo">eté</span><span class="courant">a été</span> enseveli dans
+      <br class="lb"/><a class="place" href="#idx-pl-terre-thomassin">la terre de M(onsieur) l'abbé de Thomassin</a> au dessus des
+      <br class="lb"/><a class="place" href="#idx-pl-jassels-goyrans">Jassels de Goyrans</a>.
+      Aubert, curé <span class="timbre">[paraphe]</span>.</p>
+    </section>
+  </section>
+
+</div>
+
+<section id="index">
+  <h2>Index des personnes</h2>
+  <ul class="index">
+    <li id="idx-p-jean-goyran-seignor">Jean Goyran dit Seignor<span class="note-ed"> — Décédé le 17 septembre 1720 (acte 1).</span></li>
+    <li id="idx-p-joseph-perin">Joseph Perin<span class="note-ed"> — Décédé le 19 septembre 1720 (acte 2).</span></li>
+    <li id="idx-p-marie-perin">Marie Perin<span class="note-ed"> — Décédée le 22 septembre 1720 (acte 3).</span></li>
+    <li id="idx-p-marie-rose-reynaud">Marie Rose Reynaud<span class="note-ed"> — Décédée le 24 septembre 1720 (acte 4).</span></li>
+    <li id="idx-p-joseph-reynaud">Joseph Reynaud, maître chirurgien<span class="note-ed"> — Père de Marie Rose Reynaud (acte 4).</span></li>
+    <li id="idx-p-joseph-goyran-job">Joseph Goyran Caballon dit Job<span class="note-ed"> — Décédé du mal contagieux le 26 septembre 1720 (acte 5).</span></li>
+    <li id="idx-p-jacques-perin">Jacques Perin<span class="note-ed"> — Décédé du mal contagieux le 28 septembre 1720 (acte 6).</span></li>
+    <li id="idx-p-catherine-barbe">Catherine Barbe dite Cucuronde<span class="note-ed"> — Décédée le 30 septembre 1720 (acte 7).</span></li>
+    <li id="idx-p-joseph-leirand-camus">Joseph Leirand Camus<span class="note-ed"> — Mari de Catherine Barbe (acte 7).</span></li>
+    <li id="idx-p-antoine-veran">Antoine Veran<span class="note-ed"> — Décédé du mal contagieux le 30 septembre 1720 (acte 8).</span></li>
+    <li id="idx-p-esprit-andre-goyran">Esprit André Goyran<span class="note-ed"> — Décédé du mal contagieux le 2 octobre 1720 (acte 9).</span></li>
+    <li id="idx-p-joseph-quiden">Joseph dit Quiden<span class="note-ed"> — Père d'Esprit André Goyran (acte 9).</span></li>
+    <li id="idx-p-aubert">Aubert, curé<span class="note-ed"> — Signature et paraphe de tous les actes.</span></li>
+    <li id="idx-p-abbe-thomassin">L'abbé de Thomassin<span class="note-ed"> — Propriétaire d'une terre citée à l'acte 9.</span></li>
+  </ul>
+
+  <h2>Index des lieux</h2>
+  <ul class="index">
+    <li id="idx-pl-rognac">Rognac<span class="note-ed"> — Commune des Bouches-du-Rhône, sur la rive orientale de l'étang de Berre.</span></li>
+    <li id="idx-pl-generalite-aix">Generalité d'Aix<span class="note-ed"> — Timbre de la generalité porté en tête du folio.</span></li>
+    <li id="idx-pl-cimetiere-paroisse">Cimetière de cette paroisse<span class="note-ed"> — Lieu d'inhumation des actes 1 et 4.</span></li>
+    <li id="idx-pl-vigne-puis">Vigne près du puis<span class="note-ed"> — Lieu d'inhumation des actes 2, 5 et 6.</span></li>
+    <li id="idx-pl-vigne-glaciere">Vigne au-dessus de la glacière<span class="note-ed"> — Lieu d'inhumation de l'acte 7.</span></li>
+    <li id="idx-pl-ferrage-fauconniere">Ferrage allant à Fauconnière<span class="note-ed"> — Lieu d'inhumation de l'acte 8.</span></li>
+    <li id="idx-pl-terre-thomassin">Terre de M. l'abbé de Thomassin<span class="note-ed"> — Lieu d'inhumation de l'acte 9.</span></li>
+    <li id="idx-pl-jassels-goyrans">Jassels de Goyrans<span class="note-ed"> — Repère topographique voisin, cité à l'acte 9.</span></li>
+  </ul>
+</section>
+
+<footer>
+  <p>Double édition semi-diplomatique et courante. L'édition semi-diplomatique conserve
+  la graphie et les abréviations de l'original ; l'édition courante les développe et
+  normalise. Codage TEI P5 ; feuille XSLT 1.0 disponible dans le dépôt.</p>
+  <p>Droits de diffusion et de reproduction : Gaëlle Le Dantec, CEPAM, UMR 7264,
+  24 avenue des Diables Bleus, 06300 Nice. Projet INED ; Master HCP, Université Côte d'Azur.</p>
+</footer>
+
+<script>
+  function setEdition(mode) {
+    document.body.className = mode;
+    document.getElementById('btn-diplo').classList.toggle('on', mode === 'diplo');
+    document.getElementById('btn-courant').classList.toggle('on', mode === 'courant');
+  }
+
+  // Vue parallèle façon EVT : localise un acte sur l'image du folio.
+  // Chaque acte porte data-zone="debut,fin" en pourcentage de la hauteur de l'image.
+  function showZone(actId) {
+    var act = document.getElementById(actId);
+    var zone = (act.dataset.zone || '').split(',');
+    if (zone.length !== 2) return;
+    var debut = parseFloat(zone[0]), fin = parseFloat(zone[1]);
+
+    var overlay = document.getElementById('overlay');
+    overlay.style.display = 'block';
+    overlay.style.top = debut + '%';
+    overlay.style.height = (fin - debut) + '%';
+
+    var frame = document.getElementById('frame');
+    var img = document.getElementById('facsimile-img');
+    if (!img.complete || img.naturalHeight === 0) return;
+    var imgH = img.offsetHeight;
+    var yTop = imgH * debut / 100;
+    var yBottom = imgH * fin / 100;
+    var target = yTop - (frame.clientHeight - (yBottom - yTop)) / 2;
+    frame.scrollTo({ top: Math.max(0, target), behavior: 'smooth' });
+  }
+</script>
+
+</body>
+</html>

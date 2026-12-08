@@ -1,0 +1,479 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Registre paroissial de décès de Rognac, folio 9r (17 septembre – 2 octobre 1720) : double édition semi-diplomatique et courante</title>
+        <respStmt>
+          <resp>Transcription</resp>
+          <name>Gaëlle Le Dantec</name>
+        </respStmt>
+        <respStmt>
+          <resp>Responsable de l'encodage XML-TEI</resp>
+          <name>[À COMPLÉTER : étudiant/e de Master 1 HCP]</name>
+        </respStmt>
+        <funder>Institut national d'études démographiques (INED)</funder>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Université Côte d'Azur, Master Humanités Classiques et Patrimoine (HCP)</publisher>
+        <pubPlace>Nice</pubPlace>
+        <availability>
+          <p>Pour les droits de diffusion et de reproduction, contacter
+          Gaëlle Le Dantec, CEPAM, UMR 7264, 24 avenue des Diables Bleus,
+          06300 Nice.</p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Aix-en-Provence</settlement>
+            <repository>Archives départementales des Bouches-du-Rhône</repository>
+            <idno type="cote">202 E 247-6</idno>
+            <msName>Registre paroissial de décès de Rognac, 1719-1720</msName>
+          </msIdentifier>
+          <msContents>
+            <summary>Registre paroissial de décès de la commune de Rognac
+            (Bouches-du-Rhône), couvrant les années 1719-1720, composé de
+            12 folios. Le présent encodage porte sur le folio 9r, qui couvre
+            les décès survenus du 17 septembre au 2 octobre 1720.</summary>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <p>Folio de registre paroissial de décès portant le timbre
+              <hi rend="uppercase">GENERALITÉ D'AIX</hi>, folioté « 9 » en tête.</p>
+            </objectDesc>
+          </physDesc>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Le texte est encodé une seule fois selon le principe de la double lecture
+        (<ref target="#double-edition">voir note</ref>) : les éléments
+        <gi>choice</gi> regroupant <gi>orig</gi>/<gi>reg</gi> (graphie et
+        ponctuation) et <gi>abbr</gi>/<gi>expan</gi> (abréviations) permettent de
+        générer, par simple traitement XSLT, soit l'édition semi-diplomatique
+        (conservation de <gi>orig</gi> et <gi>abbr</gi>), soit l'édition courante
+        (substitution de <gi>reg</gi> et <gi>expan</gi>).</p>
+        <p>Les sauts de ligne du manuscrit sont encodés par <gi>lb</gi> ; chaque acte
+        constitue un paragraphe <gi>p</gi> dans une division <gi>div</gi>
+        type="act". Les mentions marginales sont encodées par <gi>note</gi>
+        type="marge".</p>
+        <normalization>
+          <p>Les timbres fiscaux et le paraphe sont encodés comme figures descriptives
+          (<gi>figure</gi>/<gi>figDesc</gi>).</p>
+        </normalization>
+      </editorialDecl>
+      <projectDesc>
+        <p>L'édition électronique des registres de décès de 1720 des communes du
+        pourtour de l'étang de Berre s'inscrit dans un projet d'étude de l'INED
+        (Institut national d'études démographiques) sur l'extension de la peste
+        de Marseille à cet espace géographique : quand les premiers décès
+        clairement identifiés comme liés à la peste sont-ils survenus, dans
+        quelle commune en premier, et comment et avec quelle rapidité
+        l'épidémie s'est-elle répandue de commune à commune autour de l'étang
+        de Berre ?</p>
+        <p>Ce projet d'édition électronique entre dans le cadre d'un cours du
+        Master Humanités Classiques et Patrimoine (HCP) de l'Université
+        Côte d'Azur.</p>
+      </projectDesc>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr">Français ancien (XVIIIe siècle)</language>
+      </langUsage>
+      <particDesc>
+        <listPerson>
+          <person xml:id="p-jean-goyran-seignor">
+            <persName type="orig">Jean Goyran dit Seignor</persName>
+            <sex value="1"/><age>environ trente ans</age>
+            <event type="death" when="1720-09-17"><desc>Décédé le 17 septembre 1720 (acte 1).</desc></event>
+          </person>
+          <person xml:id="p-joseph-perin">
+            <persName type="orig">Joseph Perin</persName>
+            <sex value="1"/><age>six mois</age>
+            <event type="death" when="1720-09-19"><desc>Décédé le 19 septembre 1720 (acte 2).</desc></event>
+          </person>
+          <person xml:id="p-marie-perin">
+            <persName type="orig">Marie Perin</persName>
+            <sex value="2"/><age>trois ans sept mois et cinq jours</age>
+            <event type="death" when="1720-09-22"><desc>Décédée le 22 septembre 1720 (acte 3).</desc></event>
+          </person>
+          <person xml:id="p-marie-rose-reynaud">
+            <persName type="orig">Marie Rose Reynaud</persName>
+            <sex value="2"/><age>seize mois</age>
+            <event type="death" when="1720-09-24"><desc>Décédée le 24 septembre 1720 (acte 4).</desc></event>
+          </person>
+          <person xml:id="p-joseph-reynaud">
+            <persName type="orig">Joseph Reynaud</persName>
+            <roleName type="occupation">maître chirurgien</roleName>
+            <sex value="1"/>
+            <note>Père de Marie Rose Reynaud (acte 4).</note>
+          </person>
+          <person xml:id="p-joseph-goyran-job">
+            <persName type="orig">Joseph Goyran Caballon dit Job</persName>
+            <sex value="1"/><age>environ trente ans</age>
+            <event type="death" when="1720-09-26"><desc>Décédé du mal contagieux le 26 septembre 1720 (acte 5).</desc></event>
+          </person>
+          <person xml:id="p-jacques-perin">
+            <persName type="orig">Jacques Perin</persName>
+            <sex value="1"/><age>environ quarante cinq ans</age>
+            <event type="death" when="1720-09-28"><desc>Décédé du mal contagieux le 28 septembre 1720 (acte 6).</desc></event>
+          </person>
+          <person xml:id="p-catherine-barbe">
+            <persName type="orig">Catherine Barbe dite Cucuronde</persName>
+            <sex value="2"/><age>cinq(uan)te cinq ans</age>
+            <relation name="spouse" active="#p-catherine-barbe" passive="#p-joseph-leirand-camus"/>
+            <event type="death" when="1720-09-30"><desc>Décédée le 30 septembre 1720 (acte 7).</desc></event>
+          </person>
+          <person xml:id="p-joseph-leirand-camus">
+            <persName type="orig">Joseph Leirand Camus</persName>
+            <sex value="1"/>
+            <note>Mari de Catherine Barbe (acte 7).</note>
+          </person>
+          <person xml:id="p-antoine-veran">
+            <persName type="orig">Antoine Veran</persName>
+            <sex value="1"/><age>cinq(uan)te ans</age>
+            <event type="death" when="1720-09-30"><desc>Décédé du mal contagieux le 30 septembre 1720 (acte 8).</desc></event>
+          </person>
+          <person xml:id="p-esprit-andre-goyran">
+            <persName type="orig">Esprit André Goyran</persName>
+            <sex value="1"/><age>cinq ans quatre mois</age>
+            <event type="death" when="1720-10-02"><desc>Décédé du mal contagieux le 2 octobre 1720 (acte 9).</desc></event>
+          </person>
+          <person xml:id="p-joseph-quiden">
+            <persName type="orig">Joseph dit Quiden</persName>
+            <sex value="1"/>
+            <note>Père d'Esprit André Goyran (acte 9).</note>
+          </person>
+          <person xml:id="p-aubert">
+            <persName type="orig">Aubert</persName>
+            <roleName type="office">curé</roleName>
+            <note>Signature et paraphe de tous les actes.</note>
+          </person>
+          <person xml:id="p-abbe-thomassin">
+            <persName type="orig">l'abbé de Thomassin</persName>
+            <roleName type="office">abbé</roleName>
+            <note>Propriétaire d'une terre citée à l'acte 9.</note>
+          </person>
+        </listPerson>
+      </particDesc>
+      <settingDesc>
+        <listPlace>
+          <place xml:id="pl-rognac">
+            <placeName>Rognac</placeName>
+            <desc>Commune du département des Bouches-du-Rhône, située à une
+            vingtaine de kilomètres au nord de Marseille, sur la rive orientale
+            de l'étang de Berre.</desc>
+          </place>
+          <place xml:id="pl-cimetiere-paroisse">
+            <placeName>Cimetière de cette paroisse</placeName>
+            <desc>Lieu d'inhumation des actes 1 et 4.</desc>
+          </place>
+          <place xml:id="pl-vigne-puis">
+            <placeName>Vigne près du puis [puits]</placeName>
+            <desc>Lieu d'inhumation des actes 2, 5 et 6.</desc>
+          </place>
+          <place xml:id="pl-vigne-glaciere">
+            <placeName>Vigne au-dessus de la glacière</placeName>
+            <desc>Lieu d'inhumation de l'acte 7.</desc>
+          </place>
+          <place xml:id="pl-ferrage-fauconniere">
+            <placeName>Ferrage allant à Fauconnière</placeName>
+            <desc>Lieu d'inhumation de l'acte 8.</desc>
+          </place>
+          <place xml:id="pl-terre-thomassin">
+            <placeName>Terre de M. l'abbé de Thomassin</placeName>
+            <desc>Lieu d'inhumation de l'acte 9.</desc>
+          </place>
+          <place xml:id="pl-jassels-goyrans">
+            <placeName>Jassels de Goyrans</placeName>
+            <desc>Repère topographique voisin, cité à l'acte 9.</desc>
+          </place>
+          <place xml:id="pl-generalite-aix">
+            <placeName>Generalité d'Aix</placeName>
+            <desc>Timbre de la generalité porté en tête du folio.</desc>
+          </place>
+        </listPlace>
+      </settingDesc>
+    </profileDesc>
+  </teiHeader>
+
+  <facsimile>
+    <surface ulx="0" uly="0" lrx="638" lry="955" url="img/fol_9r.jpg">
+      <desc>Folio 9r du registre paroissial de décès de Rognac (cote 202 E 247-6).</desc>
+      <zone xml:id="zone-act-1" ulx="0" uly="130" lrx="638" lry="200" start="#act-1"/>
+      <zone xml:id="zone-act-2" ulx="0" uly="200" lrx="638" lry="290" start="#act-2"/>
+      <zone xml:id="zone-act-3" ulx="0" uly="290" lrx="638" lry="360" start="#act-3"/>
+      <zone xml:id="zone-act-4" ulx="0" uly="360" lrx="638" lry="470" start="#act-4"/>
+      <zone xml:id="zone-act-5" ulx="0" uly="470" lrx="638" lry="560" start="#act-5"/>
+      <zone xml:id="zone-act-6" ulx="0" uly="560" lrx="638" lry="660" start="#act-6"/>
+      <zone xml:id="zone-act-7" ulx="0" uly="660" lrx="638" lry="760" start="#act-7"/>
+      <zone xml:id="zone-act-8" ulx="0" uly="760" lrx="638" lry="830" start="#act-8"/>
+      <zone xml:id="zone-act-9" ulx="0" uly="830" lrx="638" lry="920" start="#act-9"/>
+    </surface>
+  </facsimile>
+
+  <text>
+    <body>
+      <div type="folio" n="9r">
+        <pb n="9r" facs="#zone-act-1"/>
+        <fw type="folio-number" place="top">9</fw>
+        <fw type="stamp" place="top"><figure><figDesc>Timbre : GEN<ex>ERALITÉ</ex> D'AIX</figDesc></figure></fw>
+        <head type="folio-title"><choice><orig>Tempus pestilentie</orig><reg>Tempus pestilentiae</reg></choice></head>
+
+        <!-- ===================== ACTE 1 ===================== -->
+        <div type="act" xml:id="act-1" n="1">
+          <head><date when="1720-09-17">17 septembre 1720</date></head>
+          <p>
+            L'an mil sept <figure><figDesc>timbre fiscal</figDesc></figure> cent vingt et le
+            <lb/>dix sept septembre <figure><figDesc>timbre fiscal</figDesc></figure> est <choice><orig>decedé</orig><reg>décédé</reg></choice>
+            <persName ref="#p-jean-goyran-seignor"><forename>Jean</forename>
+            <surname>Goyran</surname> dit <addName>Seignor</addName></persName>
+            <lb/>âgé d'environ trente ans
+            <lb/>et a <choice><orig>eté</orig><reg>a été</reg></choice> enseveli dans le <placeName ref="#pl-cimetiere-paroisse">cimetiere
+            <lb/>de cette paroisse</placeName>.
+            <choice><orig>Aubert, curé</orig><reg>Aubert, curé</reg></choice> <figure><figDesc>paraphe</figDesc></figure>.
+          </p>
+          <note type="marge" place="margin-right">Mort
+            <lb/><persName ref="#p-jean-goyran-seignor">Jean
+            <lb/>Goyran
+            <lb/>dit Seignor</persName>
+          </note>
+        </div>
+
+        <!-- ===================== ACTE 2 ===================== -->
+        <div type="act" xml:id="act-2" n="2">
+          <head><date when="1720-09-19">19 septembre 1720</date></head>
+          <p>
+            L'an que dessus et le dix neuf septembre est <choice><orig>dece</orig><reg>décé</reg></choice>
+            <lb break="no"/><choice><orig>dé</orig><reg>dé</reg></choice>
+            <persName ref="#p-joseph-perin"><forename>Joseph</forename>
+            <surname>Perin</surname></persName> âgé de six mois et a <choice><orig>eté</orig><reg>a été</reg></choice> enseveli
+            <lb/>dans <placeName ref="#pl-vigne-puis">sa vigne près du puis</placeName>.
+            Aubert, curé <figure><figDesc>paraphe</figDesc></figure>.
+          </p>
+          <note type="marge" place="margin-right">Mort
+            <lb/><persName ref="#p-joseph-perin">Joseph
+            <lb/>Perin</persName>
+          </note>
+        </div>
+
+        <!-- ===================== ACTE 3 ===================== -->
+        <div type="act" xml:id="act-3" n="3">
+          <head><date when="1720-09-22">22 septembre 1720</date></head>
+          <p>
+            L'an que dessus et le vingt deux septembre morte
+            <lb/><persName ref="#p-marie-perin"><forename>Marie</forename>
+            <surname>Perin</surname></persName> âgée de trois ans sept mois et cinq
+            <lb/>jours et a <choice><orig>eté</orig><reg>a été</reg></choice> ensevelie dans <placeName ref="#pl-vigne-puis">la même vigne</placeName>.
+            <lb/>Aubert, curé <figure><figDesc>paraphe</figDesc></figure>.
+          </p>
+          <note type="marge" place="margin-right">Morte
+            <lb/><persName ref="#p-marie-perin">Marie
+            <lb/>Perin</persName>
+          </note>
+        </div>
+
+        <!-- ===================== ACTE 4 ===================== -->
+        <div type="act" xml:id="act-4" n="4">
+          <head><date when="1720-09-24">24 septembre 1720</date></head>
+          <p>
+            L'an que dessus et le vingt quatre septembre est
+            <lb/><choice><orig>decedée</orig><reg>décédée</reg></choice> et a <choice><orig>eté</orig><reg>a été</reg></choice> ensevelie dans le <placeName ref="#pl-cimetiere-paroisse">cimetiere
+            <lb/>de cette paroisse</placeName>
+            <persName ref="#p-marie-rose-reynaud"><forename>Marie</forename>
+            <forename>Rose</forename>
+            <surname>Reynaud</surname></persName> fille de
+            <lb/><persName ref="#p-joseph-reynaud"><abbr><ex>S</ex>(ieu)r</abbr>
+            <forename>Joseph</forename>
+            <surname>Reynaud</surname>
+            <roleName><abbr><ex>m</ex>(aîtr)e</abbr> chirurgien</roleName></persName> âgée de seize
+            <lb/>mois. Aubert, curé <figure><figDesc>paraphe</figDesc></figure>.
+          </p>
+          <note type="marge" place="margin-right">Morte
+            <lb/><persName ref="#p-marie-rose-reynaud">Marie
+            <lb/>Rose
+            <lb/>Reynaud</persName>
+          </note>
+        </div>
+
+        <!-- ===================== ACTE 5 ===================== -->
+        <div type="act" xml:id="act-5" n="5">
+          <head><date when="1720-09-26">26 septembre 1720</date></head>
+          <p>
+            L'an que dessus et le vingt six septembre est <choice><orig>decedé</orig><reg>décédé</reg></choice>
+            <lb/>du mal contagieux
+            <persName ref="#p-joseph-goyran-job"><forename>Joseph</forename>
+            <surname>Goyran</surname>
+            <surname>Caballon</surname> dit <addName>Job</addName></persName> âgé d'environ trente ans et a <choice><orig>eté</orig><reg>a été</reg></choice> enseveli dans
+            <lb/><placeName ref="#pl-vigne-puis">sa vigne près du puis</placeName>.
+            Aubert, curé <figure><figDesc>paraphe</figDesc></figure>.
+          </p>
+          <note type="marge" place="margin-right">Mort
+            <lb/><persName ref="#p-joseph-goyran-job">Joseph
+            <lb/>Goyran
+            <lb/>dit Job</persName>
+          </note>
+        </div>
+
+        <!-- ===================== ACTE 6 ===================== -->
+        <div type="act" xml:id="act-6" n="6">
+          <head><date when="1720-09-28">28 septembre 1720</date></head>
+          <p>
+            L'an que dessus et le vingt huit septembre est <choice><orig>dece</orig><reg>déce</reg></choice>
+            <lb break="no"/><choice><orig>dé</orig><reg>dé</reg></choice> du mal contagieux
+            <persName ref="#p-jacques-perin"><forename>Jacques</forename>
+            <surname>Perin</surname></persName> après avoir
+            <lb/>reçu les <choice><orig>sacremens</orig><reg>sacrements</reg></choice> de <choice><orig>l'Eglise</orig><reg>l'Église</reg></choice> âgé d'environ
+            <lb/>quarante cinq ans, et a <choice><orig>eté</orig><reg>a été</reg></choice> enseveli dans sa
+            <lb/><placeName ref="#pl-vigne-puis">vigne près du puis</placeName>.
+            Aubert, curé <figure><figDesc>paraphe</figDesc></figure>.
+          </p>
+          <note type="marge" place="margin-right">Mort
+            <lb/><persName ref="#p-jacques-perin">Jacques
+            <lb/>Perin</persName>
+          </note>
+        </div>
+
+        <!-- ===================== ACTE 7 ===================== -->
+        <div type="act" xml:id="act-7" n="7">
+          <head><date when="1720-09-30">30 septembre 1720</date></head>
+          <p>
+            L'an que dessus et le trente septembre morte Ca
+            <lb break="no"/><choice><orig>therine</orig><reg>therine</reg></choice>
+            <persName ref="#p-catherine-barbe"><forename>Catherine</forename>
+            <surname>Barbe</surname> dite <addName>Cucuronde</addName></persName> épouse de
+            <persName ref="#p-joseph-leirand-camus"><forename>Joseph</forename>
+            <surname>Leirand</surname>
+            <surname>Camus</surname></persName> âgée de
+            <lb/><choice><orig>cinq(uan)te</orig><reg>cinquante</reg></choice> cinq ans après avoir
+            <lb/>reçu les <choice><orig>sacremens</orig><reg>sacrements</reg></choice> de <choice><orig>l'Eglise</orig><reg>l'Église</reg></choice> et a <choice><orig>eté</orig><reg>a été</reg></choice> ensevelie dans
+            <lb/><placeName ref="#pl-vigne-glaciere">la vigne au dessus de la glaciere</placeName>.
+            <lb/>Aubert, curé <figure><figDesc>paraphe</figDesc></figure>.
+          </p>
+          <note type="marge" place="margin-right">Morte
+            <lb/><persName ref="#p-catherine-barbe">Catherine
+            <lb/>Barbe</persName>
+          </note>
+        </div>
+
+        <!-- ===================== ACTE 8 ===================== -->
+        <div type="act" xml:id="act-8" n="8">
+          <head><date when="1720-09-30">30 septembre 1720</date></head>
+          <p>
+            L'an et jour que dessus est <choice><orig>decedé</orig><reg>décédé</reg></choice> du mal conta
+            <lb break="no"/><choice><orig>gieux</orig><reg>gieux</reg></choice>
+            <persName ref="#p-antoine-veran"><forename>Antoine</forename>
+            <surname>Veran</surname></persName> âgé de
+            <choice><orig>cinq(uan)te</orig><reg>cinquante</reg></choice> ans après avoir
+            <lb/>reçu les <choice><orig>sacremens</orig><reg>sacrements</reg></choice> de <choice><orig>l'Eglise</orig><reg>l'Église</reg></choice> et a <choice><orig>eté</orig><reg>a été</reg></choice> enseveli
+            <lb/>dans <placeName ref="#pl-ferrage-fauconniere">le ferrage allans a Fauconniere</placeName>.
+            <lb/>Aubert, curé <figure><figDesc>paraphe</figDesc></figure>.
+          </p>
+          <note type="marge" place="margin-right">Mort
+            <lb/><persName ref="#p-antoine-veran">Antoine
+            <lb/>Veran</persName>
+          </note>
+        </div>
+
+        <!-- ===================== ACTE 9 ===================== -->
+        <div type="act" xml:id="act-9" n="9">
+          <head><date when="1720-10-02">2 octobre 1720</date></head>
+          <p>
+            L'an que dessus et le deux octobre est <choice><orig>decedé</orig><reg>décédé</reg></choice> du
+            <lb/>mal contagieux
+            <persName ref="#p-esprit-andre-goyran"><forename>Esprit</forename>
+            <forename>André</forename>
+            <surname>Goyran</surname></persName> fils de
+            <persName ref="#p-joseph-quiden"><forename>Joseph</forename> dit <addName>Quiden</addName></persName> âgé de cinq ans quatre mois et a <choice><orig>eté</orig><reg>a été</reg></choice> enseveli dans
+            <lb/><placeName ref="#pl-terre-thomassin">la terre de
+            <abbr><ex>M</ex>(onsieur)</abbr> l'<roleName>abbé</roleName> de Thomassin</placeName> au dessus des
+            <lb/><placeName ref="#pl-jassels-goyrans">Jassels de Goyrans</placeName>.
+            Aubert, curé <figure><figDesc>paraphe</figDesc></figure>.
+          </p>
+          <note type="marge" place="margin-right">Mort
+            <lb/><persName ref="#p-esprit-andre-goyran">Esprit
+            <lb/>André
+            <lb/>Goyran</persName>
+          </note>
+        </div>
+
+        <note xml:id="double-edition" type="editorial">
+          <p><label>Double édition.</label> Pour produire l'édition <term>semi-diplomatique</term>,
+          conserver dans chaque <gi>choice</gi> le premier élément (<gi>orig</gi>,
+          <gi>abbr</gi>) et afficher les <gi>lb</gi> comme retours à la ligne ; pour
+          l'édition <term>courante</term>, substituer le second élément (<gi>reg</gi>,
+          <gi>expan</gi>) et ne pas restituer les fins de ligne. Les <gi>figure</gi>
+          se réduisent alors à leur <gi>figDesc</gi> entre crochets.</p>
+        </note>
+      </div>
+    </body>
+    <back>
+      <div type="index" xml:id="index-personnes">
+        <head>Index des personnes</head>
+        <list type="indexPerson">
+          <item><persName ref="#p-jean-goyran-seignor">Jean Goyran dit Seignor</persName> :
+            <ref target="#act-1">acte 1</ref></item>
+          <item><persName ref="#p-joseph-perin">Joseph Perin</persName> :
+            <ref target="#act-2">acte 2</ref></item>
+          <item><persName ref="#p-marie-perin">Marie Perin</persName> :
+            <ref target="#act-3">acte 3</ref></item>
+          <item><persName ref="#p-marie-rose-reynaud">Marie Rose Reynaud</persName> :
+            <ref target="#act-4">acte 4</ref></item>
+          <item><persName ref="#p-joseph-reynaud">Joseph Reynaud, maître chirurgien</persName> :
+            <ref target="#act-4">acte 4</ref></item>
+          <item><persName ref="#p-joseph-goyran-job">Joseph Goyran Caballon dit Job</persName> :
+            <ref target="#act-5">acte 5</ref></item>
+          <item><persName ref="#p-jacques-perin">Jacques Perin</persName> :
+            <ref target="#act-6">acte 6</ref></item>
+          <item><persName ref="#p-catherine-barbe">Catherine Barbe dite Cucuronde</persName> :
+            <ref target="#act-7">acte 7</ref></item>
+          <item><persName ref="#p-joseph-leirand-camus">Joseph Leirand Camus</persName> :
+            <ref target="#act-7">acte 7</ref></item>
+          <item><persName ref="#p-antoine-veran">Antoine Veran</persName> :
+            <ref target="#act-8">acte 8</ref></item>
+          <item><persName ref="#p-esprit-andre-goyran">Esprit André Goyran</persName> :
+            <ref target="#act-9">acte 9</ref></item>
+          <item><persName ref="#p-joseph-quiden">Joseph dit Quiden</persName> :
+            <ref target="#act-9">acte 9</ref></item>
+          <item><persName ref="#p-aubert">Aubert, curé</persName> :
+            <ref target="#act-1">actes 1</ref>,
+            <ref target="#act-2">2</ref>,
+            <ref target="#act-3">3</ref>,
+            <ref target="#act-4">4</ref>,
+            <ref target="#act-5">5</ref>,
+            <ref target="#act-6">6</ref>,
+            <ref target="#act-7">7</ref>,
+            <ref target="#act-8">8</ref>,
+            <ref target="#act-9">9</ref></item>
+          <item><persName ref="#p-abbe-thomassin">L'abbé de Thomassin</persName> :
+            <ref target="#act-9">acte 9</ref></item>
+        </list>
+      </div>
+
+      <div type="index" xml:id="index-lieux">
+        <head>Index des lieux</head>
+        <list type="indexPlace">
+          <item><placeName ref="#pl-generalite-aix">Generalité d'Aix</placeName> :
+            <ref target="#act-1">tête du folio</ref></item>
+          <item><placeName ref="#pl-cimetiere-paroisse">Cimetière de la paroisse</placeName> :
+            <ref target="#act-1">acte 1</ref>,
+            <ref target="#act-4">acte 4</ref></item>
+          <item><placeName ref="#pl-vigne-puis">Vigne près du puis</placeName> :
+            <ref target="#act-2">acte 2</ref>,
+            <ref target="#act-5">acte 5</ref>,
+            <ref target="#act-6">acte 6</ref></item>
+          <item><placeName ref="#pl-vigne-glaciere">Vigne au-dessus de la glacière</placeName> :
+            <ref target="#act-7">acte 7</ref></item>
+          <item><placeName ref="#pl-ferrage-fauconniere">Ferrage allant à Fauconnière</placeName> :
+            <ref target="#act-8">acte 8</ref></item>
+          <item><placeName ref="#pl-terre-thomassin">Terre de M. l'abbé de Thomassin</placeName> :
+            <ref target="#act-9">acte 9</ref></item>
+          <item><placeName ref="#pl-jassels-goyrans">Jassels de Goyrans</placeName> :
+            <ref target="#act-9">acte 9</ref></item>
+        </list>
+      </div>
+    </back>
+  </text>
+</TEI>
